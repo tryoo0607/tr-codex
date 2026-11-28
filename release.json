@@ -2,9 +2,9 @@
   "schema_version": 1,
   "product": "codex",
   "name": "tr-codex",
-  "version": "0.8.12",
+  "version": "0.8.13",
   "profile": "guarded",
-  "source_inventory_sha256": "8bbdf039fe6c81fa86a4c5a9afbffa0a8fe36c6861f3a00f784536f74993620a",
+  "source_inventory_sha256": "44539048bb8db20db574cf95ced226d14acbaf791ce5a5dd492072635000725c",
   "operational_ready": false,
   "requires": [
     "native hook trust and new-session verification",
